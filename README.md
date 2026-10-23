@@ -5,6 +5,10 @@ An educational QR code **encoder** in plain Java 25. It follows ISO/IEC 18004 an
 written out (bit streams, Reed–Solomon over GF(256), data placement, masking), so you can read
 how a QR code is built. It has no runtime dependencies.
 
+## Tech stack
+
+Java 25, Maven, JUnit; ZXing and BoofCV (test scope only), JaCoCo.
+
 ## Features
 
 - Versions **1–10** (21×21 up to 57×57 modules)
@@ -44,7 +48,7 @@ where one character can take several bytes in UTF-8 (`"Хаб"` takes 6).
 Requirements: JDK 25 or newer, and Maven.
 
 ```sh
-mvn -B clean verify        # compile and run all tests
+mvn -B clean verify        # compile, run all tests, JaCoCo coverage check (fails below 90 % line coverage)
 mvn -B package             # build target/qr-code-builder.jar (tests included)
 ```
 
