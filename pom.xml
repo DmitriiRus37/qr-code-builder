@@ -19,12 +19,12 @@
         <boofcv.version>1.6.0</boofcv.version>
 
         <mavenCompilerPlugin.version>3.16.0</mavenCompilerPlugin.version>
-        <mavenSurefirePlugin.version>3.6.0</mavenSurefirePlugin.version>
+        <mavenSurefirePlugin.version>3.6.1</mavenSurefirePlugin.version>
         <mavenResourcesPlugin.version>3.5.0</mavenResourcesPlugin.version>
         <mavenJarPlugin.version>3.5.1</mavenJarPlugin.version>
         <mavenJavadocPlugin.version>3.12.0</mavenJavadocPlugin.version>
-        <codehausMojoVersionsMavenPlugin.version>2.23.0</codehausMojoVersionsMavenPlugin.version>
-        <jacocoMavenPlugin.version>0.8.15</jacocoMavenPlugin.version>
+        <codehausMojoVersionsMavenPlugin.version>2.26.0</codehausMojoVersionsMavenPlugin.version>
+        <jacocoMavenPlugin.version>0.8.16</jacocoMavenPlugin.version>
 
         <!-- minimum line coverage enforced by "mvn verify" (jacoco:check) -->
         <jacoco.minimum.line.coverage>0.90</jacoco.minimum.line.coverage>
